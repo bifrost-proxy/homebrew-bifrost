@@ -1,18 +1,18 @@
 class Bifrost < Formula
   desc "High-performance HTTP/HTTPS/SOCKS5 proxy server written in Rust"
   homepage "https://github.com/bifrost-proxy/bifrost"
-  version "0.0.203"
+  version "0.0.204"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/bifrost-proxy/bifrost/releases/download/v#{version}/bifrost-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "dd2b4ec50d1e99d3902f46e9bd26912b596a6d9fb7ded91bb0feb6672e09de75"
+      sha256 "f39b087cee4d6dff545521d3d3352bb0e3d24ee8ce671c5c4487eb41152864a5"
     end
 
     on_arm do
       url "https://github.com/bifrost-proxy/bifrost/releases/download/v#{version}/bifrost-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "92f1de383f3816e775f980815338c49c6d0e6e825fce8f6f28ff228691f0da0e"
+      sha256 "8804dc3861330ef2948d2c063506be9a54bc23956867f3e4df309efeb82e3674"
     end
   end
 
