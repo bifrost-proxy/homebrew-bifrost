@@ -1,7 +1,7 @@
 cask "bifrost-desktop" do
   arch arm: "aarch64-apple-darwin", intel: "x86_64-apple-darwin"
-  version "0.0.213"
-  sha256 arm: "ad488d59d846ac874af2f4a3a168c0d75150c9a607fda045a2e9afed6e14c6a9", intel: "3b421070851b07b1c784f8cf5c5b3dd485ef407885a8169e9989de96837a9467"
+  version "0.0.214"
+  sha256 arm: "c8eb241be86c1f63a7295b35527dfe032480e968ebb77070b6ba0e4a935cfb02", intel: "5383b01e4fb46737fde8429972b0284c25faadf08087dce365105b7be3c2fabc"
 
   url "https://github.com/bifrost-proxy/bifrost/releases/download/v#{version}/bifrost-desktop-v#{version}-#{arch}.dmg"
   name "Bifrost"
